@@ -13,9 +13,4 @@ Teknikerna är de som tar hand om de tickets som kommer in via systemet. Teknike
 Eleverna kommer använda siten till att skapa tickets och hålla koll på dem efteråt. De är den absoluta största gruppen.
 
 #### Lärare
-Lärare kommer använda siten till att skapa till sig själva men också elever. 
-
-## Personas
-
-
-## Scenarios
+Lärare kommer använda siten till att skapa till sig själva men också till elever. 
