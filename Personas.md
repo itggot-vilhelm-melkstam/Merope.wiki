@@ -7,5 +7,10 @@ Fredrik är IT-tekniker på Tekinkgymnasiet Ängelborg. Han är i medelåldern o
 ### Kajsa Wahlgren, 16, Elev Estetiska programmet
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/nuraika/128.jpg)
 
-Kasja går första året på gymnasiet där hon valde Estetiska programmet med inriktning Estetik och media. Hon bor med båda sina föräldrar och sin bror i en villa ca en halvtimmes resväg ifrån gymnasiet. Dat
+Kasja går första året på gymnasiet där hon valde Estetiska programmet med inriktning Estetik och media. Hon bor med båda sina föräldrar och sin bror i en villa ca en halvtimmes resväg ifrån gymnasiet. Datorer har aldrig varit hennes starka sida men på grund av hennes intresse för fotografering och bildredigering så har hin ändå lite datorvana. En dag hoppas hon starta en egen fotograf. Förutom fotografi och skolan ängnar hon sitt liv åt kompisar och lite musik.
+
+***
+### Johanna Liljegren, 29, Högstadielärare i svenska och tyska
+![](https://s3.amazonaws.com/uifaces/faces/twitter/esthercrawford/128.jpg)
+
 
