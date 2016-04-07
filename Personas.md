@@ -10,7 +10,7 @@ Fredrik är IT-tekniker på Tekinkgymnasiet Ängelborg. Han är i medelåldern o
 Kasja går första året på gymnasiet där hon valde Estetiska programmet med inriktning Estetik och media. Hon bor med båda sina föräldrar och sin bror i en villa ca en halvtimmes resväg ifrån gymnasiet. Datorer har aldrig varit hennes starka sida men på grund av hennes intresse för fotografering och bildredigering så har hin ändå lite datorvana. En dag hoppas hon starta en egen fotograf. Förutom fotografi och skolan ängnar hon sitt liv åt kompisar och lite musik.
 
 ***
-### Johanna Liljegren, 29, Högstadielärare i svenska och tyska
+### Johanna Liljegren, 29, Högstadielärare i svenska och spanska
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/esthercrawford/128.jpg)
 
-
+Johanna tillsammans med sin sambo, Casper Ekman, älskar att resa. Språk har alltid varit ett intresse som funnits i Johannas liv. 
