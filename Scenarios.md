@@ -8,18 +8,18 @@
 
 #### Uppdatera ärende
 
-### Visa ärenden (student / lärare)
+#### Visa ärenden (student / lärare)
 
-### Visa ärenden (admin)
+#### Visa ärenden (admin)
 
-### Tilldela ärende (admin)
+#### Tilldela ärende (admin)
 
-### Visa question i FAQ
+#### Visa question i FAQ
 
-### Lägga till question i FAQ (admin)
+#### Lägga till question i FAQ (admin)
 
-### Lägga till admin (admin)
+#### Lägga till admin (admin)
 
-### Ta bort admin (admin)
+#### Ta bort admin (admin)
 
-### Rensa bort gamla elever (admin)
+#### Rensa bort gamla elever (admin)
