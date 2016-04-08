@@ -15,7 +15,7 @@ Kajsa klickar länken hon fick i _Skapa ärende_ och ombeds logga in föra att s
 Fredrik har blivit tilldelat ett ärende och vill se vad som är kvar att göra. Han klickar på ärendet via _Visa ärenden (admin)_ och får upp en ruta med ärendet. Han kan se det eleven skrev in i _Skapa ärende_ och de uppdateringar som han och eleven har gjort.
 
 #### Uppdatera ärende
-Fredrik har 
+Fredrik har blivit tilldelat ett ärende genom _Skapa ärende_ och _Tilldela ärende_ och har löst det.
 
 #### Visa ärenden (student / lärare)
 
