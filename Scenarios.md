@@ -15,11 +15,12 @@ Kajsa klickar länken hon fick i _Skapa ärende_ och ombeds logga in föra att s
 Fredrik har blivit tilldelat ett ärende och vill se vad som är kvar att göra. Han klickar på ärendet via _Visa ärenden (admin)_ och får upp en ruta med ärendet. Han kan se det eleven skrev in i _Skapa ärende_ och de uppdateringar som han och eleven har gjort.
 
 #### Uppdatera ärende
-Fredrik har blivit tilldelat ett ärende genom _Skapa ärende_ och _Tilldela ärende_ och har löst det.
+Fredrik har blivit tilldelat ett ärende genom _Skapa ärende_ och _Tilldela ärende_ och vill informera om hur han ska fortsätta och hur lång tid det kommer ta. Han visar ärendet genom _Visa ärende_ och skriver in det han vill och klickar på uppdatera.
 
-#### Visa ärenden (student / lärare)
+Kajsa har registrerat ett ärende via _Registrera ärende_ men lyckades lösa problemet innan hon hann lämna in den. Därför vill hon uppdatera ärendet. Hon visar sitt ärende via _Visa ärende_ och skriver i det hon vill, lägger till en bild på lösningen och markerar att hon vill stänga ärendet. Hon klicker sedan på uppdatera för att registrera uppdateringen.
 
-#### Visa ärenden (admin)
+#### Visa ärenden
+Kajsa 
 
 #### Tilldela ärende (admin)
 
@@ -30,6 +31,8 @@ Fredrik har blivit tilldelat ett ärende genom _Skapa ärende_ och _Tilldela är
 #### Uppdatera question i FAQ (admin)
 
 #### Lägga till admin (admin)
+
+####
 
 #### Ta bort admin (admin)
 
