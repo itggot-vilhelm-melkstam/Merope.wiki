@@ -20,19 +20,32 @@ Fredrik har blivit tilldelat ett ärende genom _Skapa ärende_ och _Tilldela är
 Kajsa har registrerat ett ärende via _Registrera ärende_ men lyckades lösa problemet innan hon hann lämna in den. Därför vill hon uppdatera ärendet. Hon visar sitt ärende via _Visa ärende_ och skriver i det hon vill, lägger till en bild på lösningen och markerar att hon vill stänga ärendet. Hon klicker sedan på uppdatera för att registrera uppdateringen.
 
 #### Visa ärenden
-Kajsa 
+Kajsa vill se alla ärenden hon har skickat in. Hon klickar på "Mina ärenden" för att så se just sina ärenden. Där får hon upp en lista med alla sina ärenden.
+
+Fredrik vill se alla ärenden han har blivit tilldelade. Han klickar på "Mina ärenden" för att se de ärenden han har blivit tilldelad.
+
+Johanna vill se alla ärenden hon har skickat in, både för sig själv och sina elever. Hon klickar på "Mina ärenden" för att se det hon vill.
+
+#### Visa otilldelade ärenden (admin)
+Fredrik klickar på "Otilldelade ärenden" för att se alla ärenden som ännu är otilldelade.
 
 #### Tilldela ärende (admin)
+Fredrik visar alla otilldelade ärenden via _Visa otilldelade ärenden_. Han klickar på det ärende han vill tilldela som i _Visa ärende_ och klickar på "Tilldela ärende" och får sedan välja vem han ska tilldela ärendet till.
 
 #### Visa question i FAQ
+Kajsa har fått tillbaka sin dator men måste konfigurera Windows. Hon klickar på "FAQ" för att se alla FAQ:s och ser "Konfiguera windows". Hon klickar på den och får upp en guide över vad hon ska göra.
+
+Fredrik har hört att guiden "Installera skrivardrivrutiner" är otydlig och vill gå in och se vad han behöver ändra. Han klickar på "FAQ" för att se alla FAQ:s. Han klickar på "Installera skrivardrivrutiner" för att få se questionen.
 
 #### Lägga till question i FAQ (admin)
+Fredrik ska skriva en ny guide om hur man uppgraderar sitt RAM-minne. Han går in på FAQ och väljer "Ny Question" och med hjälp av Markdown skriver han i guiden. När rubrik, beskrivning och kategori är ifylld väljer han skapa question. 
 
 #### Uppdatera question i FAQ (admin)
+Fredrik har upp
 
 #### Lägga till admin (admin)
 
-####
+#### Lägga till lärare (admin)
 
 #### Ta bort admin (admin)
 
