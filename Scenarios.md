@@ -41,7 +41,7 @@ Fredrik har hört att guiden "Installera skrivardrivrutiner" är otydlig och vil
 Fredrik ska skriva en ny guide om hur man uppgraderar sitt RAM-minne. Han går in på FAQ och väljer "Ny Question" och med hjälp av Markdown skriver han i guiden. När rubrik, beskrivning och kategori är ifylld väljer han skapa question. 
 
 #### Uppdatera question i FAQ (admin)
-Fredrik har upp
+Fredrik har hört att guiden "Installera skrivardrivrutiner" är otydlig och vill gå in och ändra den. Han går in på questionen via _Visa question i FAQ_ och 
 
 #### Lägga till admin (admin)
 
