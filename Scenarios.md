@@ -41,12 +41,16 @@ Fredrik har hört att guiden "Installera skrivardrivrutiner" är otydlig och vil
 Fredrik ska skriva en ny guide om hur man uppgraderar sitt RAM-minne. Han går in på FAQ och väljer "Ny Question" och med hjälp av Markdown skriver han i guiden. När rubrik, beskrivning och kategori är ifylld väljer han skapa question. 
 
 #### Uppdatera question i FAQ (admin)
-Fredrik har hört att guiden "Installera skrivardrivrutiner" är otydlig och vill gå in och ändra den. Han går in på questionen via _Visa question i FAQ_ och 
+Fredrik har hört att guiden "Installera skrivardrivrutiner" är otydlig och vill gå in och ändra den. Han går in på questionen via _Visa question i FAQ_ och och väljer "Uppdatera question". Han gör de ändringar han vill och väljer "Uppdatera question"
 
-#### Lägga till admin (admin)
+#### Visa alla användare (admin)
+Fredrik vill se alla användare som är anslutna till tjänsten. Han klickar på "Användare" och dirigeras om till en lista över alla användare, admins, lärare och elever.
 
-#### Lägga till lärare (admin)
+#### Visa användare (admin)
+Fredrik går in på "Anvädare" via _Visa alla användare (admin)_ och klickar på en användare. Han får du upp en pop-up med all information om användaren.
 
-#### Ta bort admin (admin)
+#### Ändra behörighet för en användare (admin)
+Fredrik har fått en ny kollega som ska få adminrättigheter. Han går in på "Användare" genom _Visa alla användare (admin)_ och väljer personen via _Visa användare (admin)_ som ska få nya rättigheter. Han byter behörighet från "Elev" till "Admin" och väljer "Uppdatera Användare"
 
 #### Rensa bort gamla elever (admin)
+En årskurs har slutat från skolan Fredrik jobbar på och han vill ta bort dessa användare eftersom han måste det, enligt lag, att ta bort dem när han inte längre har användning av data:n. Han går in på "Användare" genom _Visa alla användare (admin)_ och markerar alla användare som han vill ta bort och klickar på "Ta bort användare". Han får sedan ett mail där han måste bekräfta borttagningen.
