@@ -12,7 +12,7 @@ En av eleverna till Johanna kommer med en trasig dator och ber henne fylla i ett
 #### Visa ärende
 Kajsa klickar länken hon fick i _Skapa ärende_ och ombeds logga in föra att se ärendet. Hon får upp ett fönster där hennes ärende syns. Hon kan se allt hon skrev in i _Skapa ärende_ och de uppdateringar till ärendet Kajsa själv och den som blev tilldelat ärendet har gjort.
 
-Fredrik har blivit tilldelat ett ärende och vill se vad som är kvar att göra. Han klickar på ärendet via _Visa ärenden (admin)_ och får upp en ruta med ärendet. Han kan se det eleven skrev in i _Skapa ärende_ och de uppdateringar som han och eleven har gjort.
+Fredrik har blivit tilldelat ett ärende och vill se vad som är kvar att göra. Han klickar på ärendet via _Visa ärenden_ och får upp en ruta med ärendet. Han kan se det eleven skrev in i _Skapa ärende_ och de uppdateringar som han och eleven har gjort.
 
 #### Uppdatera ärende
 Fredrik har blivit tilldelat ett ärende genom _Skapa ärende_ och _Tilldela ärende_ och vill informera om hur han ska fortsätta och hur lång tid det kommer ta. Han visar ärendet genom _Visa ärende_ och skriver in det han vill och klickar på uppdatera.
