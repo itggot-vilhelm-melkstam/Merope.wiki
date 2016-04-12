@@ -4,13 +4,4 @@ Kunden är de IT-ansvariga på IT-Gymnasiet Göteborg. Huvudansvarig är Joakim 
 
 ## Målgruppsanalys
 
-De som kommer använda tjänsten är elever och anställda på IT-Gymnasiet Göteborg. Målgruppen består av tre olika grupper; Tekniker(Admins), Lärare och Elever.
-
-#### Tekniker
-Teknikerna är de som tar hand om de tickets som kommer in via systemet. Teknikerna består endast av några få personer.
-
-#### Elever
-Eleverna kommer använda siten till att skapa tickets och hålla koll på dem efteråt. De är den absoluta största gruppen.
-
-#### Lärare
-Lärare kommer använda siten till att skapa till sig själva men också till elever. 
+De som kommer använda tjänsten är elever och anställda på skolor. Målgruppen består av tre olika grupper; Tekniker(Admins), Lärare och Elever. De kommer använda tjänsten för att på ett smidigare sätt hålla koll på deras datorrelaterade problem. De kommer använda olika delar av sidan, lärare och elever kommer använda den för att skicka in ärenden. Teknikerna kommer möta och lösa alla ärenden som kommer in.
