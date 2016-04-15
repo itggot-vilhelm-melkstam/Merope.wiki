@@ -32,16 +32,16 @@ Fredrik klickar på "Otilldelade ärenden" för att se alla ärenden som ännu �
 #### Tilldela ärende (admin)
 Fredrik visar alla otilldelade ärenden via _Visa otilldelade ärenden_. Han klickar på det ärende han vill tilldela som i _Visa ärende_ och klickar på "Tilldela ärende" och får sedan välja vem han ska tilldela ärendet till.
 
-#### Visa question i FAQ
-Kajsa har fått tillbaka sin dator men måste konfigurera Windows. Hon klickar på "FAQ" för att se alla FAQ:s och ser "Konfiguera windows". Hon klickar på den och får upp en guide över vad hon ska göra.
+#### Visa fråga i knowledge base
+Kajsa har fått tillbaka sin dator men måste konfigurera Windows. Hon klickar på "Knowledge Base" för att se alla frågor och ser "Konfiguera windows". Hon klickar på den och får upp en guide över vad hon ska göra.
 
-Fredrik har hört att guiden "Installera skrivardrivrutiner" är otydlig och vill gå in och se vad han behöver ändra. Han klickar på "FAQ" för att se alla FAQ:s. Han klickar på "Installera skrivardrivrutiner" för att få se questionen.
+Fredrik har hört att guiden "Installera skrivardrivrutiner" är otydlig och vill gå in och se vad han behöver ändra. Han klickar på "Knowledge Base" för att se alla frågor. Han klickar på "Installera skrivardrivrutiner" för att få se questionen.
 
-#### Lägga till question i FAQ (admin)
-Fredrik ska skriva en ny guide om hur man uppgraderar sitt RAM-minne. Han går in på FAQ och väljer "Ny Question" och med hjälp av Markdown skriver han i guiden. När rubrik, beskrivning och kategori är ifylld väljer han skapa question. 
+#### Lägga till fråga i Knowledge Base (admin)
+Fredrik ska skriva en ny guide om hur man uppgraderar sitt RAM-minne. Han går in på "Knowledge Base" och väljer "Ny Fråga" och med hjälp av Markdown skriver han i guiden. När rubrik, beskrivning och kategori är ifylld väljer han skapa question. 
 
-#### Uppdatera question i FAQ (admin)
-Fredrik har hört att guiden "Installera skrivardrivrutiner" är otydlig och vill gå in och ändra den. Han går in på questionen via _Visa question i FAQ_ och och väljer "Uppdatera question". Han gör de ändringar han vill och väljer "Uppdatera question"
+#### Uppdatera fråga i Knowledge Base (admin)
+Fredrik har hört att guiden "Installera skrivardrivrutiner" är otydlig och vill gå in och ändra den. Han går in på frågan via _Visa fråga i Knowledgebase_ och och väljer "Uppdatera Fråga". Han gör de ändringar han vill och väljer "Uppdatera Fråga"
 
 #### Visa alla användare (admin)
 Fredrik vill se alla användare som är anslutna till tjänsten. Han klickar på "Användare" och dirigeras om till en lista över alla användare, admins, lärare och elever.
